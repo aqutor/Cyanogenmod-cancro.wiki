@@ -2,7 +2,7 @@
 
 此补丁原为 Flyme 设计，后经过夜赏霜的修改可供于 CM 的使用。在这里仅供测试，请小米4用户反馈是否运行正常。
 
-补丁： http://pan.baidu.com/s/1o6mXBkA
+补丁： https://github.com/AirScr/Cyanogenmod-cancro/raw/master/module/camera-patch-v-2.2-for-mi4-CM12.1-only.zip
 
 贡献者：[weishizuoze](https://github.com/weishizuoze)  [夜赏霜](http://www.miui.com/space-uid-28420580.html)
 
