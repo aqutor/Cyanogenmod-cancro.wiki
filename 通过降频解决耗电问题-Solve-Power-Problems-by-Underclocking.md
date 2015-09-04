@@ -3,7 +3,7 @@
 
 方法：通过兼容的第三方 Recovery 刷入补丁。
 
-下载：http://pan.baidu.com/s/1gdk4hGJ
+下载：https://github.com/AirScr/Cyanogenmod-cancro/raw/master/module/CPUto1.03Ghz.zip
 
 贡献者：[黒武器123](http://www.miui.com/space-uid-172277246.html) 
 
