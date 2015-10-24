@@ -1,1 +1,3 @@
-CyanogenMod 是一个为<a href="http://en.wikipedia.org/wiki/zh:%E6%99%BA%E8%83%BD%E6%89%8B%E6%9C%BA" class="extiw" title="wikipedia:zh:智能手机">智能手机</a>和<a href="http://en.wikipedia.org/wiki/zh:%E5%B9%B3%E6%9D%BF%E7%94%B5%E8%84%91" class="extiw" title="wikipedia:zh:平板电脑">平板电脑</a>定制的增强型<a href="http://en.wikipedia.org/wiki/zh:%E5%BC%80%E6%94%BE%E6%BA%90%E4%BB%A3%E7%A0%81" class="extiw" title="wikipedia:zh:开放源代码">开放源代码</a><a href="http://en.wikipedia.org/wiki/zh:%E5%9B%BA%E4%BB%B6" class="extiw" title="wikipedia:zh:固件">固件</a>，基于<a href="http://en.wikipedia.org/wiki/zh:Android" class="extiw" title="wikipedia:zh:Android">Android</a>移动<a href="http://en.wikipedia.org/wiki/zh:%E6%93%8D%E4%BD%9C%E7%B3%BB%E7%BB%9F" class="extiw" title="wikipedia:zh:操作系统">操作系统</a>。
+CyanogenMod is an enhanced open source firmware distribution for smartphones and tablet computers based on the Android mobile operating system.
+
+CyanogenMod 是一个为智能手机和平板电脑定制的增强型开放源代码固件，基于 Android 移动操作系统。
