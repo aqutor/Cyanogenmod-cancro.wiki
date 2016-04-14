@@ -1,3 +1,5 @@
+Please visit [Google](https://support.google.com/googleplay/answer/6270602?hl=en) for English version of this passage.
+
 将 Google Play 中的应用安装到运行 Android 6.0 及更高版本的设备上时，您可以控制该应用可以访问的功能或信息（称为权限）。例如，应用可能需要获取相应权限才能查看您设备上的通讯录或位置信息。您可以在将应用安装到设备上后控制其所需权限。
 
 **提示**：要查看您的设备使用的 Android 版本，请依次转到设备上的主**设置**菜单 > **关于手机**或**关于平板电脑**。
