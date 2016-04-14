@@ -1,6 +1,3 @@
-注意！本站点的 Issues 已关闭，如需提交问题请访问：https://cacm.airscr.com/
-***
-
 首先，感谢各位加入专为中国大陆 Cancro 的 Cyanogenmod 用户创建 GitHub 页面。
 
 在这里你可以在 Issues 中提交你所遇到的问题以方便我们后续进行处理。在 Wiki 中可以查询一些已知问题的解决方案。
