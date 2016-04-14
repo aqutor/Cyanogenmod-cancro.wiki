@@ -56,6 +56,7 @@
 `int NETWORK_MODE_TD_SCDMA_CDMA_EVDO_GSM_WCDMA  = 21; /*TD-SCDMA,EvDo,CDMA,GSM/WCDMA*/`
 
 `int NETWORK_MODE_TD_SCDMA_LTE_CDMA_EVDO_GSM_WCDMA = 22; /* TD-SCDMA/LTE/GSM/WCDMA, CDMA, and EvDo */`
+
 3. 修改保存后，恢复出厂设置（双清），即可正常使用对应的网络。
 
 注意：第二步执行时请确认文件的读写权限没有发生变动，否则会导致开机卡屏的问题产生。
