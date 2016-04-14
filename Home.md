@@ -1,3 +1,5 @@
+[点击这里获取讨论方式。](https://github.com/AirScr/Cyanogenmod-cancro/wiki/%E8%AE%A8%E8%AE%BA%E6%96%B9%E5%BC%8F-Communication-Method)
+
 首先，感谢各位加入专为中国大陆 Cancro 的 Cyanogenmod 用户创建 GitHub 页面。
 
 在这里你可以在 Issues 中提交你所遇到的问题以方便我们后续进行处理。在 Wiki 中可以查询一些已知问题的解决方案。
@@ -14,6 +16,8 @@
 
 另外，右边是 Wiki 的目录。
 ***
+
+[Check here to get communication method.](https://github.com/AirScr/Cyanogenmod-cancro/wiki/%E8%AE%A8%E8%AE%BA%E6%96%B9%E5%BC%8F-Communication-Method)
 
 Firstly, thanks for joining GitHub which is for Cyanogenmod on Cancro.
 
