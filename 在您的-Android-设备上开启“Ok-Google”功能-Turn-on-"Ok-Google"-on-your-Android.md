@@ -1,3 +1,5 @@
+Please visit [Google](https://support.google.com/websearch/answer/6031948?hl=en) for English version of this passage.
+
 您可以对着自己的手机或平板电脑说出“Ok Google”开始进行语音搜索，或请求 Google 为您执行各种操作。
 
 ### 开启“Ok Google”功能
