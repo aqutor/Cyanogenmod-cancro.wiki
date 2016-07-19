@@ -32,6 +32,6 @@ Please read the tips carefully:
 * Recovery Version
 * System log (if need)
 
-All issues can't be solved by a person, please help each out except asking questions.
+All issues can't be solved by one person, you can help each out besides asking questions.
 
 Catalogue is over right.
